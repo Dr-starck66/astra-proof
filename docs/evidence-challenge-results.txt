@@ -1,0 +1,103 @@
+{
+  "case": "Intact demo observation",
+  "exit": 0,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "artifact",
+      "kind": "artifact",
+      "evidence_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "ARTIFACT_IDENTITY_ONLY"
+    },
+    {
+      "id": "tests",
+      "kind": "attested_junit",
+      "evidence_sha256": "ae60e5f48d51da641f50b093106dea3c79f719c7387980903fadccfc0fd68216",
+      "counts": {
+        "passed": 3,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "artifact_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "TRUSTED_OBSERVER_ATTESTATION_ONLY"
+    }
+  ]
+}
+{
+  "case": "Missing JUnit evidence",
+  "exit": 2,
+  "verdict": "PARTIAL",
+  "checks": [
+    {
+      "id": "artifact",
+      "kind": "artifact",
+      "evidence_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "ARTIFACT_IDENTITY_ONLY"
+    },
+    {
+      "id": "tests",
+      "kind": "attested_junit",
+      "verdict": "UNVERIFIED",
+      "reason": "EVIDENCE_MISSING"
+    }
+  ]
+}
+{
+  "case": "Modified JUnit evidence",
+  "exit": 1,
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "id": "artifact",
+      "kind": "artifact",
+      "evidence_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "ARTIFACT_IDENTITY_ONLY"
+    },
+    {
+      "id": "tests",
+      "kind": "attested_junit",
+      "evidence_sha256": "99b11128c4ae4733b5c9d88219b2deddea8e9f0d54d537145d1ca9ef309628ee",
+      "counts": {
+        "passed": 3,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "verdict": "FAIL",
+      "reason": "ATTESTATION_SCOPE_OR_RESULT_MISMATCH"
+    }
+  ]
+}
+{
+  "case": "Restored evidence",
+  "exit": 0,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "artifact",
+      "kind": "artifact",
+      "evidence_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "ARTIFACT_IDENTITY_ONLY"
+    },
+    {
+      "id": "tests",
+      "kind": "attested_junit",
+      "evidence_sha256": "ae60e5f48d51da641f50b093106dea3c79f719c7387980903fadccfc0fd68216",
+      "counts": {
+        "passed": 3,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "artifact_sha256": "2815beccc71f868badea754664ff3c46f4fb78c1e0ac396e73a965d0f56054a1",
+      "verdict": "PASS",
+      "scope": "TRUSTED_OBSERVER_ATTESTATION_ONLY"
+    }
+  ]
+}

@@ -13,6 +13,12 @@ Independent policy + claim + local artifacts
        + evidence hashes + checked scope
 ```
 
+## Watch the 30-second experiment
+
+[Download the short demo (MP4)](docs/ASTRA-PROOF-30s.mp4) · [Take the public reproducibility challenge](https://github.com/Dr-starck66/astra-proof/issues/1)
+
+Four actual CLI runs on a synthetic fixture: intact evidence → missing report → modified report → restored bytes. Reproduce with `python examples/evidence_challenge.py` after installation. [Recorded output](docs/evidence-challenge-results.txt). This checks evidence scope, not semantic correctness; the demo observer is not an external authority.
+
 ## Try it in under a minute
 
 Python 3.10+ and a normal package installation environment.
