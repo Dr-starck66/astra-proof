@@ -1,0 +1,2329 @@
+{
+  "schema": "astra-proof-synthetic-benchmark/v1",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seed": 11237,
+  "repetitions": 30,
+  "cases": 330,
+  "independent_scenarios": 11,
+  "correct": 330,
+  "false_accepted": 0,
+  "false_rejected": 0,
+  "hash_only_false_accepted": 240,
+  "nonpass_cases": 300,
+  "latency_median_ms": 0.3781105,
+  "latency_p95_ms": 0.695512,
+  "limitations": "Repeated fixtures, not independent samples. This tests program logic only. Hash-only verifies an artifact, not attested test execution. No external tool or scientific truth comparison.",
+  "rows": [
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.797763
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.63342
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.49857
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.117184
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.544718
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.772486
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.740528
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.537658
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.393714
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.681501
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.56673
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.537837
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.714469
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.320776
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.329318
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.365062
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.206856
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.692708
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.386814
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.66075
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.769331
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.538779
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.440694
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.164303
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.443127
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.109001
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.942418
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.715231
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.625998
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.557827
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.16139
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.301968
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.47195
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.372723
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.468615
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.398931
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.361125
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.489786
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.584296
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.267407
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.560942
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.63332
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.202881
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.480482
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.206506
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.357631
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.420714
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.153448
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.402357
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.111726
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.288958
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.151855
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.77525
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.661521
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.283821
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.298572
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.706307
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.511619
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.378591
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.507492
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.544177
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.15451
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.195751
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.409477
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.287837
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.207027
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.334987
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.370019
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.522976
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.386373
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.113999
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.504057
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.157704
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.361516
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.395466
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.369719
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.448786
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.53265
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.198775
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.401094
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.435125
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.195109
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.497468
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.427283
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.252074
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.360524
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.173427
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.499982
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.712627
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.681992
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.420053
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.434775
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.538028
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.596454
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.570796
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.214138
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.555644
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.123864
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.563896
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.211204
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.337831
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.634601
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.765275
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.50628
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.380644
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.581883
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.582073
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.22255
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.327976
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.57957
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.854848
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.43833
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.574572
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.499862
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.362177
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.316329
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.245464
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.20867
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.408887
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.463688
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.370349
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.555433
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.241087
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.574623
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.36453
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.160558
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.318623
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.360955
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.642032
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.394164
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.302438
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.342869
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.440092
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.695512
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.356449
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.444629
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.383419
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.662984
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.311372
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.518509
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.643715
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.643044
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.760468
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.534863
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.450048
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.206466
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.207358
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.519601
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.380454
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.122662
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.305753
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.470978
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.63351
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.261948
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.433262
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.163953
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.342618
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.556326
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.292083
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.365492
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.165135
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.361696
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.487994
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.298643
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.403328
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.154219
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.324301
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.331171
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.211714
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.409747
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.702953
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.124084
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.286855
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.439562
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.336669
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.157113
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.373724
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.352643
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.406283
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.210803
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.625518
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.383249
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.423077
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.506681
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.415246
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.24293
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.118346
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.115431
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.10749
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.419392
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.507012
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.640319
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.702211
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.28324
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.307806
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.561433
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.169171
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.597486
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.211393
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.113949
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.444159
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.210402
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.651496
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.389148
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.481805
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.480072
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.607451
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.123433
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.37763
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.11462
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.278713
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.457989
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.496125
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.441425
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.495775
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.428535
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.513662
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.496967
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.406883
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.277091
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.427765
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.248919
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.569445
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.29652
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.297861
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.534623
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.383819
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.430879
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.291202
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.129352
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.520773
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.245654
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.370399
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.223432
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.520071
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.413614
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.120339
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.218113
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.322929
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.653499
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.433984
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.298092
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.162401
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.212575
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.210543
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.39132
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.513411
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.497297
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.206917
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.116452
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.319544
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.737304
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.237732
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.358682
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.210272
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.353825
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.116743
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.445801
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.275268
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.351802
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.382838
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.198825
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.146367
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.14862
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.1482
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.645597
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.110864
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.147629
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.491278
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.107539
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.207217
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.201569
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.108962
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.155711
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.156271
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.204564
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.114279
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.610195
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.20241
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.599249
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.158886
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.106788
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.362988
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.448826
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.155981
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.537837
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.207999
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.279635
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.157123
+    },
+    {
+      "case": "wrong-run",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.364901
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.385061
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.336519
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.434114
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.123273
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.495184
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.208529
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.20255
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.328507
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.157453
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.224003
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.654311
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.342548
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 1.876643
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.592299
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.209341
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.553832
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.206556
+    },
+    {
+      "case": "wrong-revision",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.526831
+    },
+    {
+      "case": "valid",
+      "expected": "PASS",
+      "observed": "PASS",
+      "hash_only_accept": true,
+      "verification_ms": 0.547222
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.285053
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.211804
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.412131
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.313716
+    },
+    {
+      "case": "missing-all",
+      "expected": "UNVERIFIED",
+      "observed": "UNVERIFIED",
+      "hash_only_accept": false,
+      "verification_ms": 0.140969
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.457839
+    },
+    {
+      "case": "missing-attestation",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.550747
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.442987
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.388166
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.203451
+    },
+    {
+      "case": "forged-signature",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.649183
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.219265
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.200528
+    },
+    {
+      "case": "missing-report",
+      "expected": "PARTIAL",
+      "observed": "PARTIAL",
+      "hash_only_accept": true,
+      "verification_ms": 0.251232
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.676554
+    },
+    {
+      "case": "skipped",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.267998
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.204704
+    },
+    {
+      "case": "mutated-artifact",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": false,
+      "verification_ms": 0.287697
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.381136
+    },
+    {
+      "case": "forged-report",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.35706
+    },
+    {
+      "case": "false-positive-counter",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "hash_only_accept": true,
+      "verification_ms": 0.299274
+    }
+  ]
+}
