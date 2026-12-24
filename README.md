@@ -19,7 +19,7 @@ Independent policy + claim + local artifacts
 
 Four actual CLI runs on a synthetic fixture: intact evidence → missing report → modified report → restored bytes. Reproduce with `python examples/evidence_challenge.py` after installation. [Recorded output](docs/evidence-challenge-results.txt). This checks evidence scope, not semantic correctness; the demo observer is not an external authority.
 
-## Try it in under a minute
+## Quick start
 
 Python 3.10+ and a normal package installation environment.
 
@@ -60,6 +60,46 @@ PYTHONPATH=. python tests/benchmark.py
 ```
 
 The recorded run has 330/330 correct expected verdicts. There were no false accepts or false rejects **within these fixtures**. A hash-only comparator accepted 240 of 300 non-PASS execution claims because it deliberately checks only the artifact. This is a scope comparison, not a claim that the hash algorithm is broken or an external tool is inferior. Repeated fixtures are not independent samples. See [benchmark results](docs/benchmark.json) for all rows, latency and limits.
+
+## Beta testers: reproduce the exact documented experiment
+
+For comparison with the recorded replay, use the public revision
+[`4abd1531622160502cb526227c6188073d1f629c`](https://github.com/Dr-starck66/astra-proof/tree/4abd1531622160502cb526227c6188073d1f629c).
+Clone and checkout setup, and dependency installation, are separate from
+the offline experiment.
+
+```sh
+git clone https://github.com/Dr-starck66/astra-proof.git
+cd astra-proof
+git checkout 4abd1531622160502cb526227c6188073d1f629c
+python -m pip install .
+```
+
+The following commands were re-executed successfully on 24 December 2026
+using Python 3.12.16 and an already-installed cryptography 50.0.0.
+The package installation itself was not re-tested in that replay. These
+are POSIX-shell commands; adjust the environment setup for your shell.
+
+```sh
+python -m astra_proof demo
+python -m unittest discover -s tests -v
+PYTHONPATH=. python tests/benchmark.py
+PYTHONPATH=. python examples/evidence_challenge.py
+```
+
+Expected results: 24 passing unit tests; 330 matching expected verdicts
+across eleven repeated synthetic scenarios; and four evidence-challenge
+verdicts in order PASS, PARTIAL, FAIL, PASS (CLI exit codes 0, 2, 1, 0).
+The benchmark writes a local `docs/benchmark.json` result. Timing will
+vary by device. No AI service or account is required for the verifier.
+
+These fixtures do not establish correctness for all real-world claims,
+scientific truth, or independent certification. The demo uses a temporary
+observer key. Please report your operating system, Python version,
+commands, exit codes, unexpected behavior and a minimal synthetic
+reproduction in [the public reproducibility challenge](https://github.com/Dr-starck66/astra-proof/issues/1).
+Negative results are welcome. Never include secret keys, private files,
+personal data or production evidence in an issue.
 
 ## For reproducibility
 
